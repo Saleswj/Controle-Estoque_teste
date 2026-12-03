@@ -1,0 +1,11 @@
+{
+  "name": "controle-estoque-ads",
+  "version": "1.0.0",
+  "description": "Interface de controle de estoque ADS",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
